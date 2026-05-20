@@ -38,6 +38,14 @@ img {
     margin: 0 auto;
 }
 
+.content {
+  max-width: 800px;
+}
+
+.content p{
+  margin: 30px 0;
+}
+
 .site-header {
     position: sticky;
     top: 0;
@@ -64,12 +72,11 @@ img {
 }
 
 .brand-mark {
-    width: 44px;
-    height: 44px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     display: grid;
     place-items: center;
-    background: var(--green);
     color: white;
 }
 
@@ -110,12 +117,6 @@ img {
 .nav a:hover,
 .nav .current-menu-item > a {
   background: var(--green-soft);
-}
-
-.nav li:last-child a {
-  background: var(--green);
-  color: white;
-  font-weight: 800;
 }
 
 .hero {
@@ -159,7 +160,7 @@ h1 {
     max-width: 680px;
     margin: 26px 0 18px;
     font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(48px, 7vw, 78px);
+    font-size: clamp(36px, 5vw, 62px);
     line-height: .96;
     letter-spacing: -1.5px;
     color: var(--green-dark);
@@ -622,4 +623,52 @@ h2 {
 
 .event-meta div {
   margin-bottom: 12px;
+}
+
+.contact-card {
+    margin-top: 2rem;
+    padding: 24px;
+    max-width: 650px;
+
+    background: #f5f2eb;
+    border: 1px solid #d8d2c7;
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
+
+.contact-card strong {
+    display: block;
+    margin-bottom: 12px;
+
+    font-size: 1.2rem;
+    color: #0b5d3b;
+}
+
+.contact-card a {
+    color: #0b5d3b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.program-card h3 {
+  margin: 14px 0;
+}
+
+.program-card h3 a {
+  /* color: white; */
+  color: var(--rose);
+  text-decoration: none;
+}
+
+.program-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.event-place {
+  margin-top: 10px;
 }
